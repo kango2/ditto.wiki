@@ -20,6 +20,8 @@ RepBase 26.07 was downloaded (subscription only) into /g/data/xl04/rb9779/softwa
 
 RepeatMasker was then configured using the above paths.
 
+A 'RepeatMasker' module was installed at /g/data/xl04/rb9779/modules/RepeatMasker/4.1.2-p1, which links to a perllib prerequisite in the /g/data/xl04/rb9779/modules directory.
+
 ######
 Installation output:
 The program is installed with a the following repeat libraries:
@@ -39,5 +41,3 @@ Further documentation on the program may be found here:
   /g/data/xl04/rb9779/software/RepeatMasker/4.1.2-p1/RepeatMasker/repeatmasker.help
 
 ###
-
-A 'RepeatMasker' module was installed at /g/data/xl04/rb9779/modules/RepeatMasker/4.1.2-p1, which links to a perllib prerequisite in the /g/data/xl04/rb9779/modules directory.
