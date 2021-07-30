@@ -19,3 +19,25 @@ Libraries/README.RMRBSeqs
 RepBase 26.07 was downloaded (subscription only) into /g/data/xl04/rb9779/software/RepeatMasker/libraries for use in later steps.
 
 RepeatMasker was then configured using the above paths.
+
+######
+Installation output:
+The program is installed with a the following repeat libraries:
+File: /g/data/xl04/rb9779/software/RepeatMasker/4.1.2-p1/RepeatMasker/Libraries/RepeatMaskerLib.h5
+Database: Dfam withRBRM
+Version: 3.4
+Date: 2021-07-21
+
+Dfam - A database of transposable element (TE) sequence alignments and HMMs.
+RBRM - RepBase RepeatMasker Edition - version 20181026
+
+Total consensus sequences: 326778
+Total HMMs: 281913
+
+
+Further documentation on the program may be found here:
+  /g/data/xl04/rb9779/software/RepeatMasker/4.1.2-p1/RepeatMasker/repeatmasker.help
+
+###
+
+A 'RepeatMasker' module was installed at /g/data/xl04/rb9779/modules/RepeatMasker/4.1.2-p1, which links to a perllib prerequisite in the /g/data/xl04/rb9779/modules directory.
