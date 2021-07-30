@@ -1,9 +1,9 @@
 
 #### **RepeatMasker installation**
 
-RepeatMasker v4.1.2-p1 was installed following the instructions in <http://www.repeatmasker.org/RMDownload.html>.
+Renzo Balboa
 
-Notes:
+RepeatMasker v4.1.2-p1 was installed following the instructions in <http://www.repeatmasker.org/RMDownload.html>.
 
 RepeatMasker was set up to use rmblast version v2.11.0 by default to find repeat sequences. RMBlast was installed using instructions obtained from <http://www.repeatmasker.org/RMBlast.html> in /g/data/xl04/rb9779/software/RepeatMasker/4.1.2-p1/RepeatMasker/Libraries. Prebuilt libraries for Linux were used in the installation.
 
@@ -22,7 +22,11 @@ RepeatMasker was then configured using the above paths.
 
 A 'RepeatMasker' module was installed at /g/data/xl04/rb9779/modules/RepeatMasker/4.1.2-p1, which links to a perllib prerequisite in the /g/data/xl04/rb9779/modules directory.
 
-######
+RepeatMasker was then tested on a test dataset /g/data/xl04/rb9779/repeatmasker/test, giving the same results as <https://davetang.org/wiki2/index.php?title=RepeatMasker>.
+
+__________
+Notes:
+
 Installation output:
 The program is installed with a the following repeat libraries:
 File: /g/data/xl04/rb9779/software/RepeatMasker/4.1.2-p1/RepeatMasker/Libraries/RepeatMaskerLib.h5
@@ -39,5 +43,3 @@ Total HMMs: 281913
 
 Further documentation on the program may be found here:
   /g/data/xl04/rb9779/software/RepeatMasker/4.1.2-p1/RepeatMasker/repeatmasker.help
-
-###
