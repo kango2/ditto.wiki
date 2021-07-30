@@ -20,7 +20,7 @@ RepBase 26.07 was downloaded (subscription only) into /g/data/xl04/rb9779/softwa
 
 RepeatMasker was then configured using the above paths.
 
-A 'RepeatMasker' module was installed at /g/data/xl04/rb9779/modules/RepeatMasker/4.1.2-p1, which links to a perllib prerequisite in the /g/data/xl04/rb9779/modules directory.
+A 'RepeatMasker' module was installed at /g/data/xl04/rb9779/modules/RepeatMasker/4.1.2-p1, which links to perllib and python3 (h5py library) prerequisites in the /g/data/xl04/rb9779/modules directory.
 
 RepeatMasker was then tested on a test dataset /g/data/xl04/rb9779/repeatmasker/test, giving the same results as <https://davetang.org/wiki2/index.php?title=RepeatMasker>.
 
